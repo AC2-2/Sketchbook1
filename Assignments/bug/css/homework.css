@@ -1,0 +1,134 @@
+/* ==========================================================================
+   body override adjustments for this page
+  ========================================================================== */
+
+body {
+  padding: 80px;
+  background-image: linear-gradient(#191970, #333333, #000000);
+  height: 100vh;
+  position: relative;
+}
+
+p{
+  color: white;
+}
+
+h3{
+  color: white;
+}
+
+/* instructions are embedded within this CSS file for the homework assignment */
+
+.circle {
+    background-color: #F6F1D5;
+    position: relative;
+    border-radius: 50%;
+      /* the border-radius property allows you to round corners.In this case, we've rounded all corners 50%,which creates a circle. Experiment with this property.*/
+    width: 40%;
+    height: auto;
+    padding-top: 40%;
+    box-shadow: -10px -5px 50px 15px rgba(246, 241, 213, .5);
+    cursor: crosshair;
+    transition-duration: 2s;
+    /* transition-duration: 2s; */
+    box-shadow: 20px 10px 10px 10px black;
+    /* box shadow can help add detail to elements. the values are: 
+    • offset of x-axis, 
+    • offset of y-axis 
+    • blur radius
+    • spread radius
+    • color
+    you need to include all of these properties in order for the shadow to work, play with the values until you are satisfied with the results.*/
+}
+
+
+/* PART ONE due 3/20 */
+
+/* 1.position the stars wherever you want by using absolute positioning. Let's get into the habit of using % instead of pixels - also, resize them as you see fit*/
+
+/* 2. Add a hover effect for each star using:
+transform: scale()
+transform: skew()
+transform: translate()
+transform: rotate() */
+
+/* 3. Now, if we want to slow those transform properties down we can add a transition-duration to each base or normal styling, go ahead and do this - play with the timing until you are satisfied*/
+
+/* 4. you can add multiple transforms to each star, however, you must make them part of the same property in order for all of them to work. Add a second transform to each star*/
+
+/* 5. add a hover effect for the .circle - make the box-shadow move from one side of the moon to the other and give it a duration of 2 seconds
+hint: adjust the first two value only if they are negative values to begin with, make them positive and see what happens
+*/
+
+/* 5. add more stars to the mix and experiment with placement and hover effects. */
+
+
+
+#starOne {
+  /* cursor: ;
+  width: ;
+  position: ;
+  top: ;
+  left:; 
+  transition-duration:;*/
+
+  cursor: wait;
+  position: absolute;
+  top: 10%;
+  left: 70%;
+  transition-duration: 100s;
+  height: 20%;
+  width: 15%;
+}
+
+#starOne:hover{
+  transform: rotate(500000000deg)
+}
+
+#starTwo {
+cursor: not-allowed;
+position: absolute;
+top: 30%;
+left: 25%;
+transition-duration: 100ms;
+height: 5%;
+width: 5%;
+}
+
+#starTwo:hover {
+  transform: scale(10)
+}
+
+#starThree {
+  cursor: grab;
+  position: absolute;
+  top: 45%;
+  left: 45%;
+  transition-duration: 50s;
+  height: 30%;
+  width: 30%;
+}
+
+#starThree:hover {
+  transform: translate(800px, 0px);
+}
+
+#starFour {
+  cursor: none;
+  position: absolute;
+  top: 70%;
+  left: 10%;
+  transition-duration: 50s;
+  height: 25%;
+  width: 20%;
+}
+
+#starFour:hover {
+  transform: skew(90000000deg, 2deg) scale(0.5) rotate(90000000000deg);
+}
+
+/* .circle:hover {
+  box-shadow: ;
+} */
+
+

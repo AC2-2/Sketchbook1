@@ -10,20 +10,24 @@ for now, you can leave these alone */
 /* Css is how we add all things style, below there are two simple styles added
 go ahead and play with these, can you get the colors to change? What do you notice?
  */
+html{
+    height: 100%;
+}
+
 
 body {
 
     color: #26241C;
     background-color: #051b9c;
-        display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    background-image: url(../img/testimage.jpg)
 }
 
-div {
-    background-color: rgb(77, 77, 219);
-    width: 500px;
+.textbox {
+    background-color: rgb(33, 33, 82);
+    width: 100%;
     height: fit-content;
     margin-top: 100px;
     margin-bottom: 50px;
@@ -32,6 +36,71 @@ div {
     flex-direction: column;
     border: black dotted 5px;
     padding: 10px;
+    z-index: 0;
+}
+
+.textboxassignments {
+    background-color: rgb(33, 33, 82);
+    max-width: 30%;
+    min-height: 100%;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border: black dotted 5px;
+    padding: 10px;
+    z-index: 0;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+.textboxintro {
+    background-color: rgb(33, 33, 82);
+    max-width: 70%;
+    min-height: 100%;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border: black dotted 5px;
+    padding: 10px;
+    z-index: 0;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+.textboxduo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 10px;
+    height: 750px;
+}
+
+.textboxcheckpoints {
+    background-color: rgb(33, 33, 82);
+    width: 100%;
+    height: fit-content;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border: black dotted 5px;
+    padding: 10px;
+    z-index: 0;
+    position: relative;
+}
+
+.yeah {
+    justify-content: center;
+    margin: auto;
+    text-align: center;
+    align-items: center;
+    width: 80%;
+
 }
 
 .header {
@@ -39,15 +108,60 @@ div {
     font-size: 60px;
     top: 20px;
     color: rgb(214, 205, 103);
+    position: relative;
+    z-index: 1;
 }
 
-a {
-    color: rgb(214, 205, 103);
+.link:hover {
+    color: rgb(81, 255, 220);
+    text-decoration: underline;
+}
+
+p, h2, h3 {
+    color: whitesmoke;
+}
+
+p {
+    text-align: left;
+    margin-left: 0;
+    align-items: flex-start;
+    width: 100%;
+}
+
+hr {
+    width: 100%;
+}
+
+.link {
+    color: rgb(214, 205, 103) !important;
     text-decoration: none;
     font-style: normal;
 }
 
-a :hover {
-    color: rgb(81, 255, 220);
-    text-decoration: underline;
+
+@media screen and (max-width: 1000px) {
+    * {
+        size: 50%;
+    }
+
+    .textboxduo {
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        min-width: 100%;
+        height: fit-content;
+    }
+    .textboxassignments {
+        min-width: 100%;
+        height: fit-content;
+    }
+
+    .textboxintro {
+        min-width: 100%;
+        height: fit-content
+    }
+
 }
+
+/*old color in case it's needed rgb(77, 77, 219);*/ 

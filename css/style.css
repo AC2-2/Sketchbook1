@@ -138,8 +138,22 @@ hr {
     font-style: normal;
 }
 
+#hohoho {
+    top: 3%;
+    left: 3%;
+    position: absolute;
+    height: auto;
+    width: 5%;
+    transition-duration: 500ms;
+    cursor:pointer;
+}
 
-@media screen and (max-width: 1000px) {
+#hohoho:hover {
+    transform: rotate(-15deg) scale(1.2)
+
+}
+
+@media screen and (max-width: 800px) {
     * {
         size: 50%;
     }
@@ -163,5 +177,10 @@ hr {
     }
 
 }
+
+@media screen and (min-width: 800px) {
+
+}
+
 
 /*old color in case it's needed rgb(77, 77, 219);*/ 

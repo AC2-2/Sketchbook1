@@ -153,6 +153,16 @@ hr {
 
 }
 
+#width {
+    height: auto;
+    width: 20%;
+}
+
+#snow {
+    display: none;
+    position: absolute;
+}
+
 @media screen and (max-width: 800px) {
     * {
         size: 50%;

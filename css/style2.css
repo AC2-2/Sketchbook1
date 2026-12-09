@@ -168,6 +168,10 @@ hr {
     top: 0;
 }
 
+#broke {
+    text-align: center;
+}
+
 @media screen and (max-width: 800px) {
     * {
         size: 50%;

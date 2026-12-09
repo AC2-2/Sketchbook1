@@ -132,7 +132,7 @@ hr {
     width: 100%;
 }
 
-.link {
+.link{
     color: rgb(214, 205, 103) !important;
     text-decoration: none;
     font-style: normal;
@@ -161,6 +161,10 @@ hr {
 #snow {
     display: none;
     position: absolute;
+}
+
+#broke {
+    text-align: center;
 }
 
 @media screen and (max-width: 800px) {
